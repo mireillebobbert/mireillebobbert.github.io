@@ -9,8 +9,8 @@
 
   <!-- BEFORE -->
   <rect x="0" y="0" width="800" height="900" fill="#f4e6e0"/>
-  <text x="90" y="150" class="sans" font-size="30" letter-spacing="4" fill="#a4553f" font-weight="600">BEFORE</text>
-  <text x="90" y="250" class="serif" font-size="96" fill="#5b2a1e">Every 6+ weeks</text>
+  <text x="400" y="150" text-anchor="middle" class="sans" font-size="30" letter-spacing="4" fill="#a4553f" font-weight="600">BEFORE</text>
+  <text x="400" y="250" text-anchor="middle" class="serif" font-size="76" fill="#5b2a1e">Every 6+ weeks</text>
 
   <!-- sparse release timeline -->
   <line x1="90" y1="360" x2="710" y2="360" stroke="#d9b8ab" stroke-width="6" stroke-linecap="round"/>
@@ -40,8 +40,8 @@
 
   <!-- AFTER -->
   <rect x="800" y="0" width="800" height="900" fill="#2f6b45"/>
-  <text x="890" y="150" class="sans" font-size="30" letter-spacing="4" fill="#bfe3cc" font-weight="600">AFTER</text>
-  <text x="890" y="250" class="serif" font-size="96" fill="#ffffff">Every 2 weeks</text>
+  <text x="1200" y="150" text-anchor="middle" class="sans" font-size="30" letter-spacing="4" fill="#bfe3cc" font-weight="600">AFTER</text>
+  <text x="1200" y="250" text-anchor="middle" class="serif" font-size="76" fill="#ffffff">Every 2 weeks</text>
 
   <!-- dense release timeline -->
   <line x1="890" y1="360" x2="1510" y2="360" stroke="#4f8a64" stroke-width="6" stroke-linecap="round"/>
